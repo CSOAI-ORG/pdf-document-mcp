@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "pdf-document-mcp"
-version = "1.0.8"
+version = "1.0.9"
 readme = "README.md"
 description = "Pdf Document Mcp: extract text from pdf (Extract text content from a PDF file. Optionally specify pag); convert pdf to markdown (Convert a PDF document to Markdown format. Detects headings ); merge pdfs (Merge multiple PDF files into a single document.); extract tables (Extract table-like structures from a specific page in a PDF.). pip install pdf-document-mcp."
 license = {file = "LICENSE"}
@@ -25,5 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-pdf-document-mcp = "server:main"
-pdf_document_mcp = "server:main"
+pdf-document-mcp = "pdf_document_mcp.server:main"
+pdf_document_mcp = "pdf_document_mcp.server:main"
+
+[tool.setuptools]
+packages = ["pdf_document_mcp"]
